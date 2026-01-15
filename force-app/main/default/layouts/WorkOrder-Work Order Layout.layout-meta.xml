@@ -170,7 +170,7 @@
         <fields>Status</fields>
         <relatedList>ChildWorkOrders</relatedList>
     </relatedLists>
-    <relatedLists>
+    <!-- <relatedLists>
         <fields>Name</fields>
         <fields>Contact</fields>
         <fields>Account</fields>
@@ -179,7 +179,7 @@
         <fields>SchedEndTime</fields>
         <fields>EarliestStartTime</fields>
         <relatedList>ServiceAppointments</relatedList>
-    </relatedLists>
+    </relatedLists> -->
     <relatedLists>
         <fields>Skill</fields>
         <fields>SkillLevel</fields>
